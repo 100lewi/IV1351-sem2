@@ -1,0 +1,5 @@
+QUERY PLAN
+Seq Scan on v_1_planned_hours_calculations_cached  (cost=0.00..1.54 rows=54 width=68) (actual time=0.013..0.014 rows=54.00 loops=1)
+  Buffers: shared hit=1
+Planning Time: 0.043 ms
+Execution Time: 0.025 ms

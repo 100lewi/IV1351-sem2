@@ -1,0 +1,159 @@
+Course Code,Course Instance ID,HP,Teacher's Name,Designation,Lecture Hours,Tutorial Hours,Lab Hours,Seminar Hours,Other Overhead Hours,Admin,Exam,Total
+BB1050,2025-160,7.5,Iris Norén,Associate Professor,0,23.75,0,0,0,0,0,23.75
+BB1050,2025-160,7.5,Karin Persson,Course Admin,0,0,0,14.30,0,0,0,14.30
+BB1050,2025-160,7.5,Kristina Fredriksson,PhD Student,46.80,0,0,0,0,32.00,34.00,112.80
+DA1600,2025-165,3.0,Daniel Landström,Associate Professor,45.00,0,0,0,0,0,0,45.00
+DA1600,2025-165,3.0,Ines Österberg,Lecturer,0,22.50,0,0,0,0,0,22.50
+DA1600,2025-155,3.0,Kari Jansson,Teaching Assistant,37.80,0,0,0,0,55.00,31.00,123.80
+DA1600,2025-165,3.0,Katrin Andersson,Course Admin,0,0,0,0,11.00,0,0,11.00
+DA1600,2025-137,3.0,Linnéa Berglund,Teaching Assistant,0,0,0,24.70,0,0,0,24.70
+DA1600,2025-165,3.0,Liv Norén,Lecturer,0,0,0,24.70,0,0,0,24.70
+DA1600,2025-137,3.0,Mikael Lundqvist,Course Admin,28.80,0,0,0,0,21.00,66.00,115.80
+DA1600,2025-165,3.0,Olof Edström,PhD Student,0,0,0,0,0,30.00,64.00,94.00
+DA1600,2025-155,3.0,Peter Karlsson,PhD Student,0,0,0,14.30,0,0,0,14.30
+DD1337,2025-144,7.5,Anders Hellman,Course Admin,0,0,0,16.90,0,0,0,16.90
+DD1337,2025-144,7.5,Christina Hanna,Lecturer,46.80,0,0,0,0,56.00,35.00,137.80
+DD1337,2025-116,7.5,Elisabeth Lundell,Professor,0,0,61.50,0,0,0,0,61.50
+DD1337,2025-116,7.5,Ian Adolfsson,Professor,21.60,0,0,0,0,0,0,21.60
+DD1337,2025-116,7.5,Ines Österberg,Lecturer,0,0,0,0,0,43.00,65.00,108.00
+DD1337,2025-144,7.5,Matilda Torstensson,Course Admin,0,0,0,0,17.00,0,0,17.00
+DD1420,2025-118,7.5,Astrid Göransson,Course Admin,0,12.50,0,0,0,0,0,12.50
+DD1420,2025-118,7.5,Ian Adolfsson,Professor,0,0,0,14.30,0,0,0,14.30
+DD1420,2025-118,7.5,Linnéa Berglund,Teaching Assistant,28.80,0,0,0,0,36.00,59.00,123.80
+DD1420,2025-161,7.5,Mikael Lundqvist,Course Admin,0,0,0,24.70,0,0,0,24.70
+DD1420,2025-161,7.5,Olof Edström,PhD Student,39.60,0,0,0,0,41.00,61.00,141.60
+DD2350,2025-162,9.0,Erik Eriksson,Associate Professor,52.20,0,0,0,0,59.00,54.00,165.20
+DD2350,2025-133,9.0,Knut Johansson,PhD Student,0,0,0,0,0,0,45.00,45.00
+DD2350,2025-133,9.0,Lars Andersson,Professor,0,0,0,22.10,0,0,0,22.10
+DD2350,2025-162,9.0,Linnéa Bengtsson,Teaching Assistant,0,0,0,20.80,0,0,0,20.80
+DD2350,2025-133,9.0,Louise Danielsson,Teaching Assistant,32.40,0,0,0,0,24.00,0,56.40
+DD2380,2025-127,6.0,Erik Eriksson,Associate Professor,0,21.25,0,0,0,0,0,21.25
+DD2380,2025-138,6.0,Kristina Fredriksson,PhD Student,0,22.50,0,0,0,0,0,22.50
+DD2380,2025-138,6.0,Lars Mårtensson,Course Admin,36.00,0,0,0,0,29.00,56.00,121.00
+DD2380,2025-127,6.0,Linnéa Bengtsson,Teaching Assistant,27.00,0,0,0,0,41.00,64.00,132.00
+DD2380,2025-127,6.0,Margret Gustavsson,Professor,0,0,81.00,0,0,0,0,81.00
+DD2380,2025-138,6.0,Sandra Henriksson,Associate Professor,0,0,0,20.80,0,0,0,20.80
+DD2420,2025-130,7.5,Ingvar Forsman,Associate Professor,0,0,52.50,0,0,0,0,52.50
+DD2420,2025-130,7.5,Lars Mårtensson,Course Admin,0,15.00,0,0,0,0,0,15.00
+DD2420,2025-130,7.5,Maria Larsson,Professor,28.80,0,0,0,0,55.00,63.00,146.80
+DD2434,2025-122,7.5,Anders Englund,Teaching Assistant,48.60,0,0,0,0,21.00,48.00,117.60
+DD2434,2025-122,7.5,Ingvar Forsman,Associate Professor,0,0,0,15.60,0,0,0,15.60
+DD2434,2025-149,7.5,Kari Jansson,Teaching Assistant,0,0,0,0,0,0,67.00,67.00
+DD2434,2025-122,7.5,Louise Danielsson,Teaching Assistant,0,17.50,0,0,0,0,0,17.50
+DD2434,2025-149,7.5,Matilda Torstensson,Course Admin,0,0,0,0,0,24.00,0,24.00
+DD2434,2025-149,7.5,Olof Edström,PhD Student,41.40,0,0,0,0,0,0,41.40
+DD2434,2025-149,7.5,Stina Strandberg,PhD Student,0,0,0,16.90,0,0,0,16.90
+DD2434,2025-149,7.5,Sven Borg,Teaching Assistant,0,0,0,0,10.00,0,0,10.00
+DH1620,2025-128,6.0,Axel Jonsson,Course Admin,0,0,0,0,0,0,76.00,76.00
+DH1620,2025-128,6.0,Brita Larsson,Associate Professor,0,0,0,16.90,0,0,0,16.90
+DH1620,2025-140,6.0,Dan Olausson,Associate Professor,0,0,0,20.80,0,0,0,20.80
+DH1620,2025-140,6.0,Iris Norén,Associate Professor,30.60,0,0,0,0,32.00,42.00,104.60
+DH1620,2025-167,6.0,Katrin Andersson,Course Admin,0,0,36.00,0,0,0,0,36.00
+DH1620,2025-128,6.0,Kristina Fredriksson,PhD Student,39.60,0,0,0,0,23.00,0,62.60
+DH1620,2025-128,6.0,Lars Mårtensson,Course Admin,0,17.50,0,0,0,0,0,17.50
+DH1620,2025-167,6.0,Robin Thorén,Lecturer,21.60,0,0,0,0,39.00,56.00,116.60
+DH1620,2025-167,6.0,Ronny Larsson,Course Admin,0,13.75,0,0,0,0,0,13.75
+DH2642,2025-121,7.5,Axel Jonsson,Course Admin,0,0,0,26.00,0,0,0,26.00
+DH2642,2025-121,7.5,Colin Lindquist,Associate Professor,36.00,0,0,0,0,50.00,77.00,163.00
+DH2642,2025-121,7.5,Henrik Jonsson,PhD Student,0,15.00,0,0,0,0,0,15.00
+DH2642,2025-132,7.5,Ian Adolfsson,Professor,37.80,0,0,0,0,41.00,71.00,149.80
+DH2642,2025-132,7.5,Jan Bergqvist,Teaching Assistant,0,13.75,0,0,0,0,0,13.75
+DH2642,2025-147,7.5,Mikael Nilsson,Teaching Assistant,0,0,0,19.50,0,0,0,19.50
+DH2642,2025-132,7.5,Stina Strandberg,PhD Student,0,0,0,24.70,0,0,0,24.70
+DH2642,2025-147,7.5,Tommy Ahlgren,Lecturer,36.00,0,0,0,0,46.00,36.00,118.00
+ID1018,2025-145,7.5,Henrik Jonsson,PhD Student,0,0,87.00,0,0,0,0,87.00
+ID1018,2025-117,7.5,Jan Bergqvist,Teaching Assistant,46.80,0,0,0,0,29.00,44.00,119.80
+ID1018,2025-145,7.5,Josefin Blomqvist,Course Admin,50.40,0,0,0,0,0,0,50.40
+ID1018,2025-117,7.5,Maja Andersson,Teaching Assistant,0,0,70.50,0,0,0,0,70.50
+ID1018,2025-145,7.5,Maria Karlsson,Lecturer,0,0,0,0,0,39.00,47.00,86.00
+ID1217,2025-135,7.5,Henning Lundström,Lecturer,27.00,0,0,0,0,26.00,48.00,101.00
+ID1217,2025-135,7.5,Iris Norén,Associate Professor,0,18.75,0,0,0,0,0,18.75
+ID1217,2025-150,7.5,Linda Olsson,Professor,0,0,84.00,0,0,0,0,84.00
+ID1217,2025-150,7.5,Maria Karlsson,Lecturer,0,12.50,0,0,0,0,0,12.50
+ID1217,2025-135,7.5,Nathalie Liljegren,PhD Student,0,0,51.00,0,0,0,0,51.00
+ID1217,2025-150,7.5,Stig Jonsson,Associate Professor,54.00,0,0,0,0,46.00,52.00,152.00
+II1305,2025-163,7.5,Axel Jonsson,Course Admin,34.20,0,0,0,0,50.00,80.00,164.20
+II1305,2025-134,7.5,Christina Hanna,Lecturer,0,0,0,0,0,0,36.00,36.00
+II1305,2025-163,7.5,Daniel Landström,Associate Professor,0,0,57.00,0,0,0,0,57.00
+II1305,2025-134,7.5,Linnéa Hägg,Professor,0,23.75,0,14.30,0,0,0,38.05
+II1305,2025-148,7.5,Maria Samuelsson,Teaching Assistant,0,0,0,0,0,47.00,35.00,82.00
+II1305,2025-134,7.5,Nathalie Liljegren,PhD Student,36.00,0,0,0,0,53.00,0,89.00
+II1305,2025-148,7.5,Olof Sjöholm,PhD Student,0,0,48.00,0,0,0,0,48.00
+II1305,2025-148,7.5,Sven Borg,Teaching Assistant,19.80,0,0,0,0,0,0,19.80
+IK1203,2025-152,7.5,André Ibrahim,Associate Professor,0,0,0,16.90,0,0,0,16.90
+IK1203,2025-124,7.5,Birger Eriksson,Associate Professor,0,0,0,16.90,0,0,0,16.90
+IK1203,2025-152,7.5,Björn Nilsson,Lecturer,32.40,0,0,0,0,26.00,35.00,93.40
+IK1203,2025-152,7.5,Elias Eriksson,Professor,0,22.50,0,0,0,0,0,22.50
+IK1203,2025-124,7.5,Ronny Larsson,Course Admin,23.40,0,0,0,0,59.00,63.00,145.40
+IV1013,2025-123,7.5,Cecilia Håkansson,Teaching Assistant,0,18.75,0,0,0,0,0,18.75
+IV1013,2025-151,7.5,Josefin Blomqvist,Course Admin,50.40,0,0,0,0,23.00,47.00,120.40
+IV1013,2025-123,7.5,Lars Andersson,Professor,0,0,0,0,20.00,0,0,20.00
+IV1013,2025-123,7.5,Linda Olsson,Professor,0,0,0,0,0,0,35.00,35.00
+IV1013,2025-123,7.5,Maria Karlsson,Lecturer,0,0,0,20.80,0,0,0,20.80
+IV1013,2025-151,7.5,Mikael Lundqvist,Course Admin,0,0,0,0,10.00,0,0,10.00
+IV1013,2025-123,7.5,Olof Klasson,Teaching Assistant,36.00,0,0,0,0,59.00,0,95.00
+IV1013,2025-151,7.5,Yvonne Karlsson,Teaching Assistant,0,0,0,16.90,0,0,0,16.90
+IV1351,2025-166,7.5,Anna Öberg,Professor,0,0,0,26.00,0,0,0,26.00
+IV1351,2025-156,7.5,Birger Eriksson,Associate Professor,0,12.50,0,0,0,0,0,12.50
+IV1351,2025-139,7.5,Björn Nilsson,Lecturer,0,0,0,23.40,0,0,0,23.40
+IV1351,2025-166,7.5,Daniel Landström,Associate Professor,0,25.00,0,0,0,0,0,25.00
+IV1351,2025-156,7.5,Henrik Hedberg,Associate Professor,0,0,0,19.50,0,0,0,19.50
+IV1351,2025-156,7.5,Karin Persson,Course Admin,0,0,0,0,0,30.00,47.00,77.00
+IV1351,2025-166,7.5,Karin Persson,Course Admin,23.40,0,0,0,0,0,0,23.40
+IV1351,2025-166,7.5,Linnéa Bengtsson,Teaching Assistant,0,0,0,0,0,38.00,0,38.00
+IV1351,2025-139,7.5,Maja Andersson,Teaching Assistant,32.40,0,0,0,0,37.00,78.00,147.40
+IV1351,2025-139,7.5,Margret Gustavsson,Professor,0,16.25,0,0,0,0,0,16.25
+IV1351,2025-156,7.5,Mikael Lundqvist,Course Admin,28.80,0,0,0,0,0,0,28.80
+IV1351,2025-166,7.5,Olof Sjöholm,PhD Student,0,0,0,0,0,0,34.00,34.00
+ME1003,2025-136,6.0,Ines Österberg,Lecturer,39.60,0,0,0,0,39.00,0,78.60
+ME1003,2025-126,6.0,Iris Norén,Associate Professor,0,0,0,19.50,0,0,0,19.50
+ME1003,2025-154,6.0,Linnéa Hägg,Professor,45.00,0,0,0,0,40.00,45.00,130.00
+ME1003,2025-136,6.0,Louise Danielsson,Teaching Assistant,0,22.50,0,0,0,0,0,22.50
+ME1003,2025-126,6.0,Maj-Britt Pettersson,Associate Professor,28.80,0,0,0,0,0,32.00,60.80
+ME1003,2025-154,6.0,Olof Klasson,Teaching Assistant,0,0,0,13.00,0,0,0,13.00
+ME1003,2025-136,6.0,Olof Sjöholm,PhD Student,0,0,0,0,0,0,74.00,74.00
+ME1003,2025-126,6.0,Ronny Larsson,Course Admin,0,0,0,0,0,58.00,0,58.00
+ME1003,2025-136,6.0,Stig Jonsson,Associate Professor,0,0,0,19.50,0,0,0,19.50
+SD2125,2025-168,7.5,Kristina Edin,Associate Professor,0,0,0,0,17.00,0,0,17.00
+SD2125,2025-168,7.5,Kristina Fredriksson,PhD Student,0,0,0,20.80,0,0,0,20.80
+SD2125,2025-141,7.5,Linnéa Berglund,Teaching Assistant,0,0,0,26.00,0,0,0,26.00
+SD2125,2025-168,7.5,Linnéa Hägg,Professor,30.60,0,0,0,0,52.00,65.00,147.60
+SD2125,2025-157,7.5,Maria Karlsson,Lecturer,48.60,0,0,0,0,48.00,54.00,150.60
+SD2125,2025-141,7.5,Ronny Larsson,Course Admin,50.40,0,0,0,0,27.00,44.00,121.40
+SD2125,2025-157,7.5,Sören Johansson,PhD Student,0,0,0,22.10,0,0,0,22.10
+SF1624,2025-119,7.5,Colin Lindquist,Associate Professor,0,0,0,14.30,0,0,0,14.30
+SF1624,2025-119,7.5,Yvonne Karlsson,Teaching Assistant,52.20,0,0,0,0,22.00,76.00,150.20
+SF1625,2025-146,7.5,Anna Öberg,Professor,0,18.75,0,0,0,0,0,18.75
+SF1625,2025-120,7.5,Björn Nilsson,Lecturer,0,13.75,0,0,0,0,0,13.75
+SF1625,2025-146,7.5,Brita Larsson,Associate Professor,0,0,0,0,0,52.00,0,52.00
+SF1625,2025-131,7.5,Colin Lindquist,Associate Professor,0,15.00,0,0,0,0,0,15.00
+SF1625,2025-146,7.5,Elisabeth Karlsson,Lecturer,21.60,0,0,0,0,0,30.00,51.60
+SF1625,2025-120,7.5,Karin Persson,Course Admin,46.80,0,0,0,0,36.00,45.00,127.80
+SF1625,2025-120,7.5,Kristina Lindgren,Professor,0,0,0,16.90,0,0,0,16.90
+SF1625,2025-146,7.5,Ronny Larsson,Course Admin,0,0,0,0,10.00,0,0,10.00
+SF1625,2025-131,7.5,Tomas Jakobsson,PhD Student,23.40,0,0,0,0,35.00,62.00,120.40
+SF1625,2025-146,7.5,Tomas Jakobsson,PhD Student,0,0,45.00,0,0,0,0,45.00
+SF1625,2025-131,7.5,Victoria Forsberg,Course Admin,0,0,0,13.00,0,0,0,13.00
+SF1901,2025-153,6.0,Berit Johansson,PhD Student,18.00,0,0,0,0,36.00,41.00,95.00
+SF1901,2025-153,6.0,Göran Svensson,Lecturer,0,0,0,15.60,0,0,0,15.60
+SF1901,2025-125,6.0,Hans Andersson,Course Admin,0,16.25,0,0,0,0,0,16.25
+SF1901,2025-125,6.0,Kristina Olofsson,Teaching Assistant,0,0,0,24.70,0,0,0,24.70
+SF1901,2025-164,6.0,Linnéa Berglund,Teaching Assistant,52.20,0,0,0,0,37.00,52.00,141.20
+SF1901,2025-125,6.0,Michaela Johansson,Course Admin,54.00,0,0,0,0,28.00,68.00,150.00
+SF1901,2025-164,6.0,Natalie Christensen,Course Admin,0,0,0,23.40,0,0,0,23.40
+SF1901,2025-164,6.0,Tomas Jakobsson,PhD Student,0,0,0,0,13.00,0,0,13.00
+SG1102,2025-142,6.0,Cecilia Håkansson,Teaching Assistant,0,0,0,14.30,0,0,0,14.30
+SG1102,2025-142,6.0,Gunilla Strandberg,Teaching Assistant,0,17.50,0,0,0,0,0,17.50
+SG1102,2025-169,6.0,Gunilla Strandberg,Teaching Assistant,0,0,0,15.60,0,0,0,15.60
+SG1102,2025-158,6.0,Iris Norén,Associate Professor,0,25.00,0,0,0,0,0,25.00
+SG1102,2025-129,6.0,Kristina Fredriksson,PhD Student,32.40,0,0,0,0,54.00,51.00,137.40
+SG1102,2025-129,6.0,Mikael Lundqvist,Course Admin,0,0,52.50,0,0,0,0,52.50
+SG1102,2025-142,6.0,Patrik Palm,Course Admin,43.20,0,0,0,0,39.00,69.00,151.20
+SG1102,2025-158,6.0,Patrik Palm,Course Admin,18.00,0,0,15.60,0,48.00,66.00,147.60
+SG1102,2025-169,6.0,Sigfrid Nilsson,Associate Professor,21.60,0,0,0,0,34.00,74.00,129.60
+SK1120,2025-159,9.0,Hans Andersson,Course Admin,0,15.00,0,0,0,0,0,15.00
+SK1120,2025-159,9.0,Ingvar Forsman,Associate Professor,41.40,0,0,0,0,34.00,48.00,123.40
+SK1120,2025-143,9.0,Kristina Olofsson,Teaching Assistant,0,0,69.00,0,0,0,0,69.00
+SK1120,2025-143,9.0,Marcus Lundh,Lecturer,0,0,0,0,0,30.00,62.00,92.00
+SK1120,2025-143,9.0,Tage Mattsson,Lecturer,43.20,0,0,0,0,0,0,43.20
+SK1120,2025-159,9.0,Viktor Olsson,Associate Professor,0,0,0,22.10,0,0,0,22.10

@@ -1,0 +1,101 @@
+QUERY PLAN
+GroupAggregate  (cost=129.16..165.64 rows=256 width=881) (actual time=0.878..1.089 rows=158.00 loops=1)
+  Group Key: cd.course_code, ((((p.first_name)::text || ' '::text) || (p.last_name)::text)), cd.periods, (concat(cd.study_year, '-', (cd.course_instance_id)::text)), cd.hp, j.job_title
+  Buffers: shared hit=197
+  ->  Sort  (cost=129.16..129.80 rows=256 width=1158) (actual time=0.870..0.881 rows=251.00 loops=1)
+        Sort Key: cd.course_code, ((((p.first_name)::text || ' '::text) || (p.last_name)::text)), cd.periods, (concat(cd.study_year, '-', (cd.course_instance_id)::text)), cd.hp, j.job_title
+        Sort Method: quicksort  Memory: 47kB
+        Buffers: shared hit=197
+        ->  Nested Loop  (cost=85.66..118.92 rows=256 width=1158) (actual time=0.483..0.650 rows=251.00 loops=1)
+              Buffers: shared hit=197
+              ->  Hash Join  (cost=85.51..107.59 rows=256 width=593) (actual time=0.474..0.554 rows=251.00 loops=1)
+                    Hash Cond: (aa.employee_id = e.id)
+                    Buffers: shared hit=183
+                    ->  Hash Join  (cost=70.82..89.38 rows=256 width=67) (actual time=0.376..0.422 rows=251.00 loops=1)
+                          Hash Cond: (aa.planned_activity_id = pa.id)
+                          Buffers: shared hit=168
+                          ->  Seq Scan on allocated_activity aa  (cost=0.00..13.00 rows=800 width=13) (actual time=0.006..0.029 rows=800.00 loops=1)
+                                Buffers: shared hit=5
+                          ->  Hash  (cost=67.62..67.62 rows=256 width=62) (actual time=0.332..0.334 rows=251.00 loops=1)
+                                Buckets: 1024  Batches: 1  Memory Usage: 25kB
+                                Buffers: shared hit=163
+                                ->  Hash Join  (cost=48.06..67.62 rows=256 width=62) (actual time=0.272..0.311 rows=251.00 loops=1)
+                                      Hash Cond: (pa.course_instance_id = cd.course_instance_id)
+                                      Buffers: shared hit=163
+                                      ->  Seq Scan on planned_activity pa  (cost=0.00..14.00 rows=800 width=12) (actual time=0.006..0.031 rows=800.00 loops=1)
+                                            Buffers: shared hit=6
+                                      ->  Hash  (cost=47.39..47.39 rows=54 width=54) (actual time=0.226..0.228 rows=54.00 loops=1)
+                                            Buckets: 1024  Batches: 1  Memory Usage: 12kB
+                                            Buffers: shared hit=157
+                                            ->  Subquery Scan on cd  (cost=46.17..47.39 rows=54 width=54) (actual time=0.211..0.221 rows=54.00 loops=1)
+                                                  Buffers: shared hit=157
+                                                  ->  HashAggregate  (cost=46.17..46.85 rows=54 width=118) (actual time=0.210..0.218 rows=54.00 loops=1)
+                                                        Group Key: c.course_code, ci.id, cl.hp
+                                                        Batches: 1  Memory Usage: 88kB
+                                                        Buffers: shared hit=157
+                                                        ->  Nested Loop  (cost=6.37..45.36 rows=54 width=58) (actual time=0.070..0.170 rows=54.00 loops=1)
+                                                              Buffers: shared hit=157
+                                                              ->  Nested Loop  (cost=6.22..34.47 rows=54 width=27) (actual time=0.067..0.128 rows=54.00 loops=1)
+                                                                    Buffers: shared hit=49
+                                                                    ->  Hash Right Join  (cost=6.05..9.20 rows=54 width=21) (actual time=0.062..0.076 rows=54.00 loops=1)
+                                                                          Hash Cond: (cip.course_instance_id = ci.id)
+                                                                          Buffers: shared hit=3
+                                                                          ->  Seq Scan on course_instance_period cip  (cost=0.00..2.69 rows=169 width=8) (actual time=0.006..0.010 rows=169.00 loops=1)
+                                                                                Buffers: shared hit=1
+                                                                          ->  Hash  (cost=5.38..5.38 rows=54 width=17) (actual time=0.047..0.047 rows=54.00 loops=1)
+                                                                                Buckets: 1024  Batches: 1  Memory Usage: 11kB
+                                                                                Buffers: shared hit=2
+                                                                                ->  Seq Scan on course_instance ci  (cost=0.00..5.38 rows=54 width=17) (actual time=0.030..0.043 rows=54.00 loops=1)
+                                                                                      Filter: ((study_year)::text = to_char((CURRENT_DATE)::timestamp with time zone, 'YYYY'::text))
+                                                                                      Rows Removed by Filter: 115
+                                                                                      Buffers: shared hit=2
+                                                                    ->  Memoize  (cost=0.16..1.07 rows=1 width=14) (actual time=0.000..0.000 rows=1.00 loops=54)
+                                                                          Cache Key: ci.course_layout_id
+                                                                          Cache Mode: logical
+                                                                          Hits: 31  Misses: 23  Evictions: 0  Overflows: 0  Memory Usage: 3kB
+                                                                          Buffers: shared hit=46
+                                                                          ->  Index Scan using pk_course_layout on course_layout cl  (cost=0.15..1.06 rows=1 width=14) (actual time=0.001..0.001 rows=1.00 loops=23)
+                                                                                Index Cond: (id = ci.course_layout_id)
+                                                                                Index Searches: 23
+                                                                                Buffers: shared hit=46
+                                                              ->  Index Scan using pk_course on course c  (cost=0.15..0.20 rows=1 width=39) (actual time=0.001..0.001 rows=1.00 loops=54)
+                                                                    Index Cond: (id = cl.course_id)
+                                                                    Index Searches: 54
+                                                                    Buffers: shared hit=108
+                    ->  Hash  (cost=13.43..13.43 rows=100 width=534) (actual time=0.093..0.094 rows=100.00 loops=1)
+                          Buckets: 1024  Batches: 1  Memory Usage: 15kB
+                          Buffers: shared hit=15
+                          ->  Nested Loop  (cost=4.41..13.43 rows=100 width=534) (actual time=0.047..0.083 rows=100.00 loops=1)
+                                Buffers: shared hit=15
+                                ->  Hash Join  (cost=4.25..6.52 rows=100 width=22) (actual time=0.037..0.051 rows=100.00 loops=1)
+                                      Hash Cond: (e.person_id = p.id)
+                                      Buffers: shared hit=3
+                                      ->  Seq Scan on employee e  (cost=0.00..2.00 rows=100 width=12) (actual time=0.011..0.013 rows=100.00 loops=1)
+                                            Buffers: shared hit=1
+                                      ->  Hash  (cost=3.00..3.00 rows=100 width=18) (actual time=0.020..0.021 rows=100.00 loops=1)
+                                            Buckets: 1024  Batches: 1  Memory Usage: 14kB
+                                            Buffers: shared hit=2
+                                            ->  Seq Scan on person p  (cost=0.00..3.00 rows=100 width=18) (actual time=0.006..0.011 rows=100.00 loops=1)
+                                                  Buffers: shared hit=2
+                                ->  Memoize  (cost=0.15..0.65 rows=1 width=520) (actual time=0.000..0.000 rows=1.00 loops=100)
+                                      Cache Key: e.job_title_id
+                                      Cache Mode: logical
+                                      Hits: 94  Misses: 6  Evictions: 0  Overflows: 0  Memory Usage: 1kB
+                                      Buffers: shared hit=12
+                                      ->  Index Scan using pk_job_title on job_title j  (cost=0.14..0.64 rows=1 width=520) (actual time=0.002..0.002 rows=1.00 loops=6)
+                                            Index Cond: (id = e.job_title_id)
+                                            Index Searches: 6
+                                            Buffers: shared hit=12
+              ->  Memoize  (cost=0.15..0.23 rows=1 width=532) (actual time=0.000..0.000 rows=1.00 loops=251)
+                    Cache Key: pa.teaching_activity_id
+                    Cache Mode: logical
+                    Hits: 244  Misses: 7  Evictions: 0  Overflows: 0  Memory Usage: 1kB
+                    Buffers: shared hit=14
+                    ->  Index Scan using pk_teaching_activity on teaching_activity ta  (cost=0.14..0.22 rows=1 width=532) (actual time=0.001..0.001 rows=1.00 loops=7)
+                          Index Cond: (id = pa.teaching_activity_id)
+                          Index Searches: 7
+                          Buffers: shared hit=14
+Planning:
+  Buffers: shared hit=36
+Planning Time: 1.080 ms
+Execution Time: 1.240 ms
